@@ -1,23 +1,13 @@
 package entities
 
 type Player struct {
-	name     string
-	color    string
-	position int
+	name  string
+	color string
 }
 
 func NewPlayer(name string, color string) Player {
 	return Player{
-		name:     name,
-		color:    color,
-		position: 1,
+		name:  name,
+		color: color,
 	}
-}
-
-func (p *Player) GetPosition() int {
-	return p.position
-}
-
-func (p *Player) UpdatePosition(newPos int) {
-	p.position = newPos
 }
